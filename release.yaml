@@ -32,10 +32,10 @@ docker-images:
     fco:
       fco-apiserver:
         name: ghcr.io/fi-ts/fco-apiserver
-        tag: v0.0.0
+        tag: v0.0.1
       fco-console:
         name: ghcr.io/fi-ts/fco-console
-        tag: v0.0.0
+        tag: v0.0.7
     fits:
       authn-webhook:
         name: r.metal-stack.io/extensions/kubernetes-authn-webhook
@@ -94,5 +94,5 @@ repositories:
       url: https://github.com/fi-ts/postgreslet
 vectors:
   metal-stack:
-    url: oci://ghcr.io/metal-stack/releases:v1.4.1
-    version: v1.4.1
+    url: oci://ghcr.io/metal-stack/releases:v1.4.2
+    version: v1.4.2
