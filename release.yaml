@@ -35,7 +35,7 @@ docker-images:
         tag: v0.0.2
       fco-console:
         name: ghcr.io/fi-ts/fco-console
-        tag: v0.0.7
+        tag: v0.0.9
     fits:
       authn-webhook:
         name: r.metal-stack.io/extensions/kubernetes-authn-webhook
