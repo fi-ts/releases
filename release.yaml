@@ -25,17 +25,17 @@ docker-images:
         url: https://github.com/fi-ts/accounting-exporter
       cloud-api:
         name: r.metal-stack.io/extensions/cloud-api
-        tag: v0.36.1
+        tag: v0.37.0
       s3-api:
         name: r.metal-stack.io/extensions/s3-api
         tag: v0.7.2
     fco:
       fco-apiserver:
         name: ghcr.io/fi-ts/fco-apiserver
-        tag: v0.0.1
+        tag: v0.0.3
       fco-console:
         name: ghcr.io/fi-ts/fco-console
-        tag: v0.0.7
+        tag: v0.0.9
     fits:
       authn-webhook:
         name: r.metal-stack.io/extensions/kubernetes-authn-webhook
@@ -94,5 +94,5 @@ repositories:
       url: https://github.com/fi-ts/postgreslet
 vectors:
   metal-stack:
-    url: oci://ghcr.io/metal-stack/releases:v1.4.2
-    version: v1.4.2
+    url: oci://ghcr.io/metal-stack/releases:v1.5.0-rc.0
+    version: v1.5.0-rc.0
